@@ -2,6 +2,10 @@
 
 iOS app for NASA's Astronomy Picture of the Day. Built with SwiftUI, has caching and works offline.
 
+# Demo 
+
+You can see the demo here - https://youtu.be/aMfuWU4YiRg
+
 ## What this app does
 
  requirements :- 
