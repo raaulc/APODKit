@@ -1,0 +1,9 @@
+{
+  "date": "invalid-date",
+  "title": "Invalid APOD",
+  "explanation": "This APOD has an invalid date format for testing error handling.",
+  "media_type": "image",
+  "url": "https://example.com/invalid.jpg",
+  "hdurl": null,
+  "copyright": "Test Copyright"
+}

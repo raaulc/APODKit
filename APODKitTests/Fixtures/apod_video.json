@@ -1,0 +1,9 @@
+{
+  "date": "2024-01-16",
+  "title": "Sample Video APOD",
+  "explanation": "This is a sample video APOD for testing purposes. It demonstrates how video content is handled in the APODKit application.",
+  "media_type": "video",
+  "url": "https://www.youtube.com/embed/dQw4w9WgXcQ",
+  "hdurl": null,
+  "copyright": "Test Copyright"
+}
